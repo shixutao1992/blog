@@ -1,0 +1,59 @@
+---
+title: "欢迎来到 Chatter Codex"
+description: "博客的第一篇文章：技术栈选型、代码高亮、目录导航与部署成本。"
+date: 2026-07-05
+tags: ["meta", "nextjs", "tailwind"]
+---
+
+这是一篇示例文章，用来验证脚手架是否跑通。
+
+## 技术栈
+
+| 关注点 | 选型 |
+| --- | --- |
+| 内容格式 | MDX（frontmatter + 组件） |
+| 代码高亮 | rehype-pretty-code（基于 Shiki，构建时渲染） |
+| 样式 | Tailwind CSS v4 + typography |
+| 搜索 | Pagefind（构建时索引） |
+| 部署 | Vercel / Cloudflare Pages（皆为免费） |
+
+## 代码高亮示例
+
+下面是一段 TypeScript：
+
+```ts title="lib/sum.ts"
+export function sum(a: number, b: number): number {
+  return a + b;
+}
+```
+
+下面是一段 Python：
+
+```python title="scripts/sum.py"
+def sum(a, b):
+    return a + b
+```
+
+下面是一段 Bash：
+
+```bash
+echo "Hello, $(whoami)"
+```
+
+## 标题锚点
+
+所有 H2/H3 都自动加上锚点链接，方便分享与目录生成。点上面的"技术栈"或
+"代码高亮示例"试试。
+
+## GFM 表格 / 任务列表
+
+- [x] 初始化 Next.js 项目
+- [x] 接入 MDX 与构建时高亮
+- [x] 接入 Tailwind typography
+- [x] Pagefind 搜索
+- [ ] 评论（Giscus）—— 第二阶段
+- [ ] Newsletter —— 第三阶段
+
+## 一句结论
+
+> 能用最朴素的工具做出可靠、可控、可生长的内容站，才是技术博客的正解。
